@@ -1,0 +1,40 @@
+{
+  "streams": [
+    {
+      "title": "my streams",
+      "description": "test",
+      "id": "xGi4VoHO8fY"
+    },
+    {
+      "title": "my streams2",
+      "description": "test2",
+      "id": "_lM8s7wDVnk"
+    },
+    {
+      "id": "C-fi2X4H-AE"
+    },
+    {
+      "title": "test stream2",
+      "description": "testing",
+      "userId": "117507417162147429181",
+      "id": "wLV9A3F6TSM"
+    },
+    {
+      "title": "test stream1",
+      "description": "test",
+      "id": "K5eRtTgMYwI"
+    },
+    {
+      "title": "test1",
+      "description": "test",
+      "id": "1S1Y0KFvW2M"
+    },
+    {
+      "title": "Taeyong",
+      "description": "ty track",
+      "userId": "117507417162147429181",
+      "id": "_qjBjCD6XMU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
